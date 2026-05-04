@@ -1,0 +1,13 @@
+# Dépendances Node.js
+node_modules/
+
+# Variables d'environnement (données sensibles)
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dossiers système
+.DS_Store
+Thumbs.db

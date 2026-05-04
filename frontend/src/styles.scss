@@ -1,0 +1,41 @@
+/* ============================================================
+   styles.scss — Styles globaux de l'application
+   ============================================================
+   Ces styles s'appliquent à toute l'application.
+   Les styles spécifiques à chaque composant sont définis
+   directement dans le fichier TypeScript du composant.
+   ============================================================ */
+
+/* Reset minimal — supprime les marges/paddings par défaut du navigateur */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Police et couleur de base */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  color: #333;
+  background-color: #f5f7fa;
+  line-height: 1.6;
+}
+
+/* Liens — apparence par défaut désactivée */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Inputs et selects — cohérence entre navigateurs */
+input, select, textarea, button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Scrollbar personnalisée (navigateurs Webkit) */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #ccc; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #aaa; }
